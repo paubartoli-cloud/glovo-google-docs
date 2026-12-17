@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.pdf
+*.png
+out/
+dist/
+build_out/
+icons/
+gdoc_batch*.json
+polish*.json
+*.sed
